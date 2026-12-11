@@ -21,8 +21,13 @@ pip install -e .
 
 ## Uso
 
-Rodar na raiz do projeto, com os PDFs das atividades em `atividades/`, a transcrição de
-referência em `dados/referencias/` e as regiões a mascarar em `dados/regioes_excluidas.json`.
+Rodar na raiz do projeto. As entradas já estão no repositório:
+
+- `atividades/`: os 5 PDFs com as fotos das atividades;
+- `dados/referencias/hiperparametrizacao.md`: a transcrição de referência das 3 páginas
+  da Atividade - Hiperparametrização, usada no CER e no WER;
+- `dados/regioes_excluidas.json`: as regiões dessas páginas que não são texto manuscrito
+  (espiral, rodapé impresso, fundo da mesa) e ficam cobertas na avaliação.
 
 ```
 python -m ocrtcc tudo          # executa todas as etapas abaixo em sequência

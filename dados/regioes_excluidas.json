@@ -1,0 +1,16 @@
+{
+  "hiperparametrizacao/p01": [
+    {"x0": 0.940, "y0": 0.000, "x1": 1.000, "y1": 1.000, "motivo": "espiral do caderno"},
+    {"x0": 0.435, "y0": 0.942, "x1": 0.545, "y1": 0.962, "motivo": "rodape impresso ANIMATIVA"},
+    {"x0": 0.000, "y0": 0.988, "x1": 1.000, "y1": 1.000, "motivo": "fundo da mesa"}
+  ],
+  "hiperparametrizacao/p02": [
+    {"x0": 0.000, "y0": 0.000, "x1": 0.022, "y1": 1.000, "motivo": "espiral do caderno"},
+    {"x0": 0.462, "y0": 0.9595, "x1": 0.572, "y1": 0.973, "motivo": "rodape impresso ANIMATIVA"}
+  ],
+  "hiperparametrizacao/p03": [
+    {"x0": 0.950, "y0": 0.000, "x1": 1.000, "y1": 1.000, "motivo": "espiral do caderno"},
+    {"x0": 0.425, "y0": 0.944, "x1": 0.540, "y1": 0.962, "motivo": "rodape impresso ANIMATIVA"},
+    {"x0": 0.000, "y0": 0.996, "x1": 1.000, "y1": 1.000, "motivo": "fundo da mesa"}
+  ]
+}

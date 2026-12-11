@@ -1,7 +1,9 @@
 .venv/
 __pycache__/
 *.egg-info/
-atividades/
-dados/
+
+# gerados pelos comandos
+dados/imagens/
+dados/manifesto.csv
 saidas/
 tessdata/
